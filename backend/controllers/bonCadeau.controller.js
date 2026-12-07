@@ -10,8 +10,8 @@ export const sendBonCadeau = async (req, res) => {
 
     // Contenu HTML de l'e-mail
     const mailOptions = {
-        from: '"Captat Hazel" <contact@hazelphotographie.fr>',
-        to: "test@hazelphotographie.fr", // Intercepté par Mailtrap
+        from: '"Captat Hazel" <captathazel.technique@gmail.com>',
+        to: process.env.CONTACT_RECEIVER || "test@hazelphotographie.fr",
         subject: `🎁 Nouvelle demande de BON CADEAU - Formule ${prestation}`,
         html: `
           <div style="font-family: sans-serif; color: #4A3E3D; max-width: 600px; margin: 0 auto; border: 1px solid #E6DFDA; padding: 25px; background-color: #FDFBF9;">
