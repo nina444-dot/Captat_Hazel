@@ -9,9 +9,8 @@ export const sendContactEmail = async (req, res) => {
 
     // Définition des options du message
     const mailOptions = {
-        from: '"Captat Hazel" <contact@hazelphotographie.fr>', 
+        from: '"Captat Hazel" <captathazel.technique@gmail.com>', 
         to: process.env.CONTACT_RECEIVER || "test@hazelphotographie.fr", 
-        bcc: "elmaaclvr@gmail.com", // Copie de suivi pour la phase de recette (à retirer post-recette)
         subject: `📩 Nouveau message de ${prenom} ${nom}`,
         html: `
           <div style="font-family: sans-serif; color: #4A3E3D; max-width: 600px; margin: 0 auto; border: 1px solid #E6DFDA; padding: 20px; background-color: #FDFBF9;">
