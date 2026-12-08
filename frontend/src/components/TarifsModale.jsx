@@ -32,13 +32,13 @@ import modaleFemme4 from '../assets/modale-femme4.webp';
 import modaleFemme5 from '../assets/modale-femme5.webp';
 import modaleFemme6 from '../assets/modale-femme6.webp';
 import modaleFemme7 from '../assets/modale-femme7.webp';
-import modaleNouveauNe1 from '../assets/modale-nouveaune1.webp';
-import modaleNouveauNe2 from '../assets/modale-nouveaune2.webp';
-import modaleNouveauNe3 from '../assets/modale-nouveaune3.webp';
-import modaleNouveauNe4 from '../assets/modale-nouveaune4.webp';
-import modaleNouveauNe5 from '../assets/modale-nouveaune5.webp';
-import modaleNouveauNe6 from '../assets/modale-nouveaune6.webp';
-import modaleNouveauNe7 from '../assets/modale-nouveaune7.webp';
+import modaleNouveauNe1 from "../assets/modale-nouveauNe1.webp";
+import modaleNouveauNe2 from "../assets/modale-nouveauNe2.webp";
+import modaleNouveauNe3 from "../assets/modale-nouveauNe3.webp";
+import modaleNouveauNe4 from "../assets/modale-nouveauNe4.webp";
+import modaleNouveauNe5 from "../assets/modale-nouveauNe5.webp";
+import modaleNouveauNe6 from "../assets/modale-nouveauNe6.webp";
+import modaleNouveauNe7 from "../assets/modale-nouveauNe7.webp";
 
 const GALERIES_PAR_CATEGORIE = {
   "Famille": [
