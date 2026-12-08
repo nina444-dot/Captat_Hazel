@@ -14,7 +14,9 @@ import fleurBeige from "../assets/fleur-beige.png";
 
 const Mariage = () => {
   const [formData, setFormData] = useState({
+    nomClient: "",
     prenomFutureConjointe: "",
+    email: "",
     dateMariage: "",
     lieuCeremonie: "",
     lieuReception: "",
@@ -62,7 +64,9 @@ const Mariage = () => {
       setStatus({ loading: false, success: res.data.message, error: null });
       
       setFormData({
+        nomClient: "",
         prenomFutureConjointe: "",
+        email: "",
         dateMariage: "",
         lieuCeremonie: "",
         lieuReception: "",
@@ -305,6 +309,7 @@ const Mariage = () => {
               <label className="text-xs uppercase tracking-widest font-bold mb-2">Prénom & Nom du / de la futur(e) conjoint(e) *</label>
               <input type="text" name="prenomFutureConjointe" required value={formData.prenomFutureConjointe} onChange={handleChange} className="w-full p-2 bg-transparent border-b border-hazel-rust/60 focus:border-hazel-rust outline-none transition text-lg" />
             </div>
+
             <div className="flex flex-col">
               <label className="text-xs uppercase tracking-widest font-bold mb-2">Date du mariage *</label>
               <input type="date" name="dateMariage" required value={formData.dateMariage} onChange={handleChange} className="w-full p-2 bg-transparent border-b border-hazel-rust/60 focus:border-hazel-rust outline-none transition text-lg" />
@@ -326,6 +331,16 @@ const Mariage = () => {
             <label className="text-xs uppercase tracking-widest font-bold mb-2">Ville / Département *</label>
             <input type="text" name="villeDepartement" required value={formData.villeDepartement} onChange={handleChange} className="w-full p-2 bg-transparent border-b border-hazel-rust/60 focus:border-hazel-rust outline-none transition text-lg" />
           </div>
+
+          <div className="flex flex-col">
+  <label className="text-xs uppercase tracking-widest font-bold mb-2">Votre prénom & nom *</label>
+  <input type="text" name="nomClient" required value={formData.nomClient} onChange={handleChange} className="w-full p-2 bg-transparent border-b border-hazel-rust/60 focus:border-hazel-rust outline-none transition text-lg" />
+</div>
+
+          <div className="flex flex-col">
+  <label className="text-xs uppercase tracking-widest font-bold mb-2">Votre adresse e-mail *</label>
+  <input type="email" name="email" required value={formData.email} onChange={handleChange} className="w-full p-2 bg-transparent border-b border-hazel-rust/60 focus:border-hazel-rust outline-none transition text-lg" />
+</div>
 
           <div className="space-y-3">
             <label className="block text-xs uppercase tracking-widest font-bold">Nombre d'invités estimé</label>
