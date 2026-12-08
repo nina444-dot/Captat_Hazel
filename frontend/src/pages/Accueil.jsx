@@ -7,7 +7,7 @@ import logo from '../assets/logo.png';
 import fleurMarron from '../assets/fleur-marron.png';
 import flecheGauche from '../assets/fleche-gauche.png';
 import flecheDroite from '../assets/fleche-droite.png';
-import flecheBas from '../assets/fleche-Bas.png';
+import flecheBas from '../assets/fleche-bas.png';
 import photoHome from '../assets/home.webp';
 import photoHome2 from '../assets/home2.webp';
 import photoFamille from '../assets/seance-famille.webp';
