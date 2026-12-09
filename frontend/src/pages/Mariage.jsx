@@ -98,7 +98,7 @@ const Mariage = () => {
           src={mariage1} 
           alt="Mariage par Hazel Photographie" 
           fetchPriority="high" 
-          className="absolute inset-0 w-full h-full object-cover z-0"
+          className="absolute inset-0 w-full h-full object-cover z-0 animate-kenburns motion-reduce:animate-none"
           style={{ filter: "brightness(0.90)" }} 
         />
         <div className="relative z-10 text-hazel-light space-y-4 max-w-4xl">
@@ -132,9 +132,9 @@ const Mariage = () => {
 
       {/* LES 3 PHOTOS */}
       <section className="grid grid-cols-1 md:grid-cols-3 gap-10 px-8 max-w-7xl mx-auto mb-24">
-        <img src={mariage2} alt="Détail mariage" className="w-full aspect-[3/4] object-cover rounded-sm shadow-sm" />
-        <img src={mariage3} alt="Instant complice" className="w-full aspect-[3/4] object-cover rounded-sm shadow-sm" />
-        <img src={mariage4} alt="Cérémonie mariage" className="w-full aspect-[3/4] object-cover rounded-sm shadow-sm" />
+        <img src={mariage2} alt="Détail mariage" className="w-full aspect-[3/4] object-cover rounded-sm shadow-sm transition duration-500 hover:-translate-y-2 hover:shadow-lg" />
+        <img src={mariage3} alt="Instant complice" className="w-full aspect-[3/4] object-cover rounded-sm shadow-sm transition duration-500 hover:-translate-y-2 hover:shadow-lg" />
+        <img src={mariage4} alt="Cérémonie mariage" className="w-full aspect-[3/4] object-cover rounded-sm shadow-sm transition duration-500 hover:-translate-y-2 hover:shadow-lg" />
       </section>
 
       {/* MES FORMULES */}
@@ -305,12 +305,12 @@ const Mariage = () => {
 
         <form onSubmit={handleSubmit} className="space-y-8 text-hazel-rust">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="flex flex-col">
+            <div className="flex flex-col justify-between">
               <label className="text-xs uppercase tracking-widest font-bold mb-2">Prénom & Nom du / de la futur(e) conjoint(e) *</label>
               <input type="text" name="prenomFutureConjointe" required value={formData.prenomFutureConjointe} onChange={handleChange} className="w-full p-2 bg-transparent border-b border-hazel-rust/60 focus:border-hazel-rust outline-none transition text-lg" />
             </div>
 
-            <div className="flex flex-col">
+            <div className="flex flex-col justify-between">
               <label className="text-xs uppercase tracking-widest font-bold mb-2">Date du mariage *</label>
               <input type="date" name="dateMariage" required value={formData.dateMariage} onChange={handleChange} className="w-full p-2 bg-transparent border-b border-hazel-rust/60 focus:border-hazel-rust outline-none transition text-lg" />
             </div>
@@ -333,14 +333,14 @@ const Mariage = () => {
           </div>
 
           <div className="flex flex-col">
-  <label className="text-xs uppercase tracking-widest font-bold mb-2">Votre prénom & nom *</label>
-  <input type="text" name="nomClient" required value={formData.nomClient} onChange={handleChange} className="w-full p-2 bg-transparent border-b border-hazel-rust/60 focus:border-hazel-rust outline-none transition text-lg" />
-</div>
+            <label className="text-xs uppercase tracking-widest font-bold mb-2">Votre prénom & nom *</label>
+            <input type="text" name="nomClient" required value={formData.nomClient} onChange={handleChange} className="w-full p-2 bg-transparent border-b border-hazel-rust/60 focus:border-hazel-rust outline-none transition text-lg" />
+          </div>
 
           <div className="flex flex-col">
-  <label className="text-xs uppercase tracking-widest font-bold mb-2">Votre adresse e-mail *</label>
-  <input type="email" name="email" required value={formData.email} onChange={handleChange} className="w-full p-2 bg-transparent border-b border-hazel-rust/60 focus:border-hazel-rust outline-none transition text-lg" />
-</div>
+            <label className="text-xs uppercase tracking-widest font-bold mb-2">Votre adresse e-mail *</label>
+            <input type="email" name="email" required value={formData.email} onChange={handleChange} className="w-full p-2 bg-transparent border-b border-hazel-rust/60 focus:border-hazel-rust outline-none transition text-lg" />
+          </div>
 
           <div className="space-y-3">
             <label className="block text-xs uppercase tracking-widest font-bold">Nombre d'invités estimé</label>

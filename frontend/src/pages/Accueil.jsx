@@ -56,7 +56,7 @@ const Accueil = () => {
     src={photoHome} 
     alt="Arrière-plan Hazel Photographie" 
     fetchPriority="high"
-    className="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none"
+    className="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none animate-kenburns motion-reduce:animate-none"
     style={{ filter: "brightness(0.70)" }}
   />
 
@@ -118,13 +118,13 @@ const Accueil = () => {
               { nom: "Femme", img: photoFemme },
               { nom: "Nouveau né", img: photoNaissance }
             ].map((seance, index) => (
-              <div key={index} className="flex flex-col items-center relative">
+              <div key={index} className="group flex flex-col items-center relative">
                 
                 <div className="aspect-[3/4] w-full bg-gray-200 shadow-md overflow-hidden rounded-[5px]">
                   <img 
                     src={seance.img} 
                     alt={`Séance ${seance.nom}`} 
-                    className="w-full h-full object-cover transition" 
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
                   />
                 </div>
 
@@ -214,7 +214,7 @@ const Accueil = () => {
                     <img 
                       src={miniPhoto} 
                       alt={`Miniature ${index + 1}`} 
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
                     />
                   </div>
                 ))}
