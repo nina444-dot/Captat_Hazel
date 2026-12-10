@@ -205,7 +205,7 @@ const TarifsModale = ({ isOpen, onClose, titre }) => {
   className="flex flex-nowrap gap-4 overflow-x-auto no-scrollbar scroll-smooth h-full items-center max-w-full"
 >
   {imagesGalerie.map((imgSrc, index) => (
-    <div key={index} className="w-[70px] h-[70px] md:w-[80px] md:h-[80px] shadow-sm shrink-0 rounded-sm border border-white overflow-hidden">
+    <div key={index} className="w-[70px] h-[70px] md:w-[80px] md:h-[80px] shadow-sm shrink-0 rounded-sm overflow-hidden">
       <img src={imgSrc} alt={`Miniature ${index + 1}`} className="w-full h-full object-cover" />
     </div>
   ))}
