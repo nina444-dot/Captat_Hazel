@@ -31,10 +31,12 @@ const Accueil = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedTitre, setSelectedTitre] = useState("");
 
-  const scroll = (direction) => {
-    if (scrollRef.current) {
-      scrollRef.current.scrollBy({
-        left: direction === 'left' ? -300 : 300,
+     const scroll = (direction) => {
+    const container = scrollRef.current;
+    if (container) {
+      const step = container.querySelector('div').offsetWidth + 16;
+      container.scrollBy({
+        left: direction === 'left' ? -step : step,
         behavior: 'smooth'
       });
     }
@@ -210,7 +212,7 @@ const Accueil = () => {
                 `}</style>
 
                 {[mini1, mini2, mini3, mini4, mini5, mini6, mini7].map((miniPhoto, index) => (
-                  <div key={index} className="w-[200px] aspect-[3/4] bg-gray-200 shadow-lg shrink-0 rounded-[2px] overflow-hidden">
+                  <div key={index} className="w-full md:w-[200px] aspect-[3/4] bg-gray-200 shadow-lg shrink-0 rounded-[2px] overflow-hidden">
                     <img 
                       src={miniPhoto} 
                       alt={`Miniature ${index + 1}`} 
